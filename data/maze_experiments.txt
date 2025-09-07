@@ -1,0 +1,39 @@
+Dijkstra's Results:
+Time: 0.0006s, Path Cost: 14.40, Nodes Visited: 164
+
+A* (EUCLIDEAN) Results:
+Time: 0.0003s, Path Cost: 14.40, Nodes Visited: 60
+
+A* (MANHATTAN) Results:
+Time: 0.0002s, Path Cost: 14.40, Nodes Visited: 45
+
+---- Testing Medium Complexity Maze ----
+
+Dijkstra's Results:
+Time: 0.0045s, Path Cost: 33.20, Nodes Visited: 552
+
+A* (EUCLIDEAN) Results:
+Time: 0.0014s, Path Cost: 33.20, Nodes Visited: 286
+
+A* (MANHATTAN) Results:
+Time: 0.0009s, Path Cost: 33.20, Nodes Visited: 186
+
+---- Testing High Complexity Maze ----
+
+Dijkstra's Results:
+Time: 0.0203s, Path Cost: 54.60, Nodes Visited: 3250
+
+A* (EUCLIDEAN) Results:
+Time: 0.0012s, Path Cost: 54.60, Nodes Visited: 232
+
+A* (MANHATTAN) Results:
+Time: 0.0008s, Path Cost: 54.60, Nodes Visited: 232
+
+Comparison Table:
+Complexity | Heuristic | A* Time (s) | A* Cost | A* Nodes | Dijkstra's Time (s) | Dijkstra's Cost | Dijkstra's Nodes
+Low | EUCLIDEAN | 0.0003 | 14.40 | 60 | 0.0006 | 14.40 | 164
+Low | MANHATTAN | 0.0002 | 14.40 | 45 | 0.0006 | 14.40 | 164
+Medium | EUCLIDEAN | 0.0014 | 33.20 | 286 | 0.0045 | 33.20 | 552
+Medium | MANHATTAN | 0.0009 | 33.20 | 186 | 0.0045 | 33.20 | 552
+High | EUCLIDEAN | 0.0012 | 54.60 | 232 | 0.0203 | 54.60 | 3250
+High | MANHATTAN | 0.0008 | 54.60 | 232 | 0.0203 | 54.60 | 3250

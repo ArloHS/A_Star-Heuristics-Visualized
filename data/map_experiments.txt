@@ -1,0 +1,44 @@
+pygame 2.6.1 (SDL 2.28.4, Python 3.13.4)
+Hello from the pygame community. https://www.pygame.org/contribute.html
+
+---- Testing Low Complexity Map ----
+
+Dijkstra's Results:
+Time: 0.0000386s, Path Cost: 150.00, Nodes Visited: 6
+
+A* (MANHATTAN) Results:
+Time: 0.0000370s, Path Cost: 150.00, Nodes Visited: 6
+
+A* (EUCLIDEAN) Results:
+Time: 0.0000312s, Path Cost: 150.00, Nodes Visited: 6
+
+---- Testing Medium Complexity Map ----
+
+Dijkstra's Results:
+Time: 0.0000286s, Path Cost: 340.00, Nodes Visited: 14
+
+A* (MANHATTAN) Results:
+Time: 0.0000248s, Path Cost: 340.00, Nodes Visited: 8
+
+A* (EUCLIDEAN) Results:
+Time: 0.0000486s, Path Cost: 340.00, Nodes Visited: 15
+
+---- Testing High Complexity Map ----
+
+Dijkstra's Results:
+Time: 0.0000396s, Path Cost: 470.00, Nodes Visited: 26
+
+A* (MANHATTAN) Results:
+Time: 0.0000565s, Path Cost: 470.00, Nodes Visited: 23
+
+A* (EUCLIDEAN) Results:
+Time: 0.0000682s, Path Cost: 470.00, Nodes Visited: 26
+
+Comparison Table:
+Complexity | Heuristic | A* Time (s) | A* Cost | A* Nodes | Dijkstra's Time (s) | Dijkstra's Cost | Dijkstra's Nodes
+Low | MANHATTAN | 0.0000 | 150.00 | 6 | 0.0000 | 150.00 | 6
+Low | EUCLIDEAN | 0.0000 | 150.00 | 6 | 0.0000 | 150.00 | 6
+Medium | MANHATTAN | 0.0000 | 340.00 | 8 | 0.0000 | 340.00 | 14
+Medium | EUCLIDEAN | 0.0000 | 340.00 | 15 | 0.0000 | 340.00 | 14
+High | MANHATTAN | 0.0001 | 470.00 | 23 | 0.0000 | 470.00 | 26
+High | EUCLIDEAN | 0.0001 | 470.00 | 26 | 0.0000 | 470.00 | 26
